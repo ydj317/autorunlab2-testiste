@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>중속달 - 중국 배송대행지 창업 플랫폼</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: {
+              50: '#eef2ff',
+              100: '#e0e7ff',
+              200: '#c7d2fe',
+              300: '#a5b4fc',
+              400: '#818cf8',
+              500: '#6366f1',
+              600: '#4f46e5',
+              700: '#4338ca',
+              800: '#3730a3',
+              900: '#312e81',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-white text-gray-800 antialiased">
+
+  <!-- 네비게이션 -->
+  <nav class="fixed w-full top-0 z-50 bg-white/80 backdrop-blur-lg border-b border-gray-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between h-16 items-center">
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 bg-gradient-to-br from-primary-500 to-primary-700 rounded-lg flex items-center justify-center text-white font-bold text-sm">중</div>
+          <span class="text-xl font-extrabold text-gray-900 tracking-tight">중속달</span>
+        </div>
+        <div class="hidden md:flex items-center space-x-7 text-sm font-medium">
+          <a href="#home" class="text-gray-600 hover:text-primary-600 transition">홈</a>
+          <a href="#services" class="text-gray-600 hover:text-primary-600 transition">서비스</a>
+          <a href="#process" class="text-gray-600 hover:text-primary-600 transition">창업절차</a>
+          <a href="#pricing" class="text-gray-600 hover:text-primary-600 transition">요금제</a>
+          <a href="#reviews" class="text-gray-600 hover:text-primary-600 transition">창업후기</a>
+          <a href="#faq" class="text-gray-600 hover:text-primary-600 transition">자주묻는질문</a>
+        </div>
+        <a href="#contact" class="bg-primary-600 text-white px-5 py-2.5 rounded-lg hover:bg-primary-700 transition font-semibold text-sm shadow-md shadow-primary-200">무료 상담</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 히어로 -->
+  <section id="home" class="pt-16">
+    <div class="relative overflow-hidden bg-gradient-to-br from-primary-900 via-primary-800 to-indigo-900">
+      <div class="absolute inset-0 opacity-10">
+        <div class="absolute top-20 left-10 w-72 h-72 bg-white rounded-full blur-3xl"></div>
+        <div class="absolute bottom-10 right-10 w-96 h-96 bg-primary-300 rounded-full blur-3xl"></div>
+      </div>
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 md:py-36">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+          <div>
+            <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm rounded-full px-4 py-2 text-sm text-primary-200 mb-8 border border-white/10">
+              <span class="w-2 h-2 bg-green-400 rounded-full animate-pulse"></span>
+              2026년 최고 창업 아이템
+            </div>
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-6">
+              중국 배대지<br>
+              <span class="bg-gradient-to-r from-primary-300 to-purple-300 bg-clip-text text-transparent">창업의 모든 것</span>
+            </h1>
+            <p class="text-lg md:text-xl text-primary-200 mb-10 leading-relaxed">
+              재고 없이, 위험 없이 시작하세요.<br>
+              중국 공장에서 한국 고객까지 원스톱 배송대행 솔루션으로 당신의 크로스보더 커머스를 시작하세요.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4">
+              <a href="#contact" class="bg-white text-primary-700 px-8 py-4 rounded-xl font-bold text-center hover:bg-primary-50 transition shadow-xl shadow-black/10 text-lg">
+                창업 무료 상담
+              </a>
+              <a href="#process" class="border-2 border-white/30 text-white px-8 py-4 rounded-xl font-semibold text-center hover:bg-white/10 transition text-lg">
+                창업 절차 알아보기
+              </a>
+            </div>
+          </div>
+          <div class="hidden md:block">
+            <div class="bg-white/10 backdrop-blur-lg rounded-3xl p-8 border border-white/15">
+              <div class="grid grid-cols-2 gap-5">
+                <div class="bg-gradient-to-br from-white/20 to-white/5 rounded-2xl p-6 text-center border border-white/10">
+                  <div class="text-4xl font-extrabold text-white mb-1">5,000+</div>
+                  <div class="text-sm text-primary-200">협력 공장</div>
+                </div>
+                <div class="bg-gradient-to-br from-white/20 to-white/5 rounded-2xl p-6 text-center border border-white/10">
+                  <div class="text-4xl font-extrabold text-white mb-1">3~7일</div>
+                  <div class="text-sm text-primary-200">평균 배송</div>
+                </div>
+                <div class="bg-gradient-to-br from-white/20 to-white/5 rounded-2xl p-6 text-center border border-white/10">
+                  <div class="text-4xl font-extrabold text-white mb-1">2,000+</div>
+                  <div class="text-sm text-primary-200">성공 창업자</div>
+                </div>
+                <div class="bg-gradient-to-br from-white/20 to-white/5 rounded-2xl p-6 text-center border border-white/10">
+                  <div class="text-4xl font-extrabold text-white mb-1">98%</div>
+                  <div class="text-sm text-primary-200">만족도</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 서비스 -->
+  <section id="services" class="py-24 md:py-32">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <div class="inline-block bg-primary-50 text-primary-700 text-sm font-bold px-4 py-1.5 rounded-full mb-4">서비스 소개</div>
+        <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900">원스톱 배송대행 솔루션</h2>
+        <p class="mt-4 text-gray-500 max-w-2xl mx-auto text-lg">상품 소싱부터 배송, A/S까지 전문가가 관리해 드립니다</p>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="bg-white rounded-2xl p-8 border border-gray-100 hover:border-primary-200 hover:shadow-xl hover:shadow-primary-50 transition-all group">
+          <div class="w-14 h-14 bg-primary-50 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-primary-100 transition">
+            <svg class="w-7 h-7 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+          </div>
+          <h3 class="text-xl font-bold mb-3 text-gray-900">엄선된 상품 소싱</h3>
+          <p class="text-gray-500 leading-relaxed">5,000여 개 중국 우수 공장과 직접 계약. 의류, 디지털, 리빙, 뷰티 등 인기 카테고리를 품질 보장과 가격 경쟁력으로 제공합니다.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-8 border border-gray-100 hover:border-primary-200 hover:shadow-xl hover:shadow-primary-50 transition-all group">
+          <div class="w-14 h-14 bg-primary-50 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-primary-100 transition">
+            <svg class="w-7 h-7 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+          </div>
+          <h3 class="text-xl font-bold mb-3 text-gray-900">자체 창고 대행 발송</h3>
+          <p class="text-gray-500 leading-relaxed">중국 자체 창고 운영으로 주문 접수 시 자동 포장 및 발송. 재고 부담 없이 주문 즉시 처리됩니다.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-8 border border-gray-100 hover:border-primary-200 hover:shadow-xl hover:shadow-primary-50 transition-all group">
+          <div class="w-14 h-14 bg-primary-50 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-primary-100 transition">
+            <svg class="w-7 h-7 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10a1 1 0 001 1h1m8-1a1 1 0 01-1 1H9m4-1V8a1 1 0 011-1h2.586a1 1 0 01.707.293l3.414 3.414a1 1 0 01.293.707V16a1 1 0 01-1 1h-1m-6-1a1 1 0 001 1h1M5 17a2 2 0 104 0m-4 0a2 2 0 114 0m6 0a2 2 0 104 0m-4 0a2 2 0 114 0"/></svg>
+          </div>
+          <h3 class="text-xl font-bold mb-3 text-gray-900">빠른 크로스보더 물류</h3>
+          <p class="text-gray-500 leading-relaxed">SF, EMS 등과 파트너십으로 3~7일 내 빠른 배송. 전 과정 물류 추적으로 고객이 안심하고 수령합니다.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-8 border border-gray-100 hover:border-primary-200 hover:shadow-xl hover:shadow-primary-50 transition-all group">
+          <div class="w-14 h-14 bg-primary-50 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-primary-100 transition">
+            <svg class="w-7 h-7 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+          </div>
+          <h3 class="text-xl font-bold mb-3 text-gray-900">상품 등록 지원</h3>
+          <p class="text-gray-500 leading-relaxed">한국어 상세페이지, 고화질 이미지 제공. 쿠팡, 네이버 등 주요 플랫폼에 간편하게 등록할 수 있습니다.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-8 border border-gray-100 hover:border-primary-200 hover:shadow-xl hover:shadow-primary-50 transition-all group">
+          <div class="w-14 h-14 bg-primary-50 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-primary-100 transition">
+            <svg class="w-7 h-7 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <h3 class="text-xl font-bold mb-3 text-gray-900">투명한 수익 구조</h3>
+          <p class="text-gray-500 leading-relaxed">마진율 30%~70% 보장. 실시간 정산, 안전한 자금 관리, 편리한 출금 시스템으로 수익을 확실히 챙기세요.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-8 border border-gray-100 hover:border-primary-200 hover:shadow-xl hover:shadow-primary-50 transition-all group">
+          <div class="w-14 h-14 bg-primary-50 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-primary-100 transition">
+            <svg class="w-7 h-7 text-primary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+          </div>
+          <h3 class="text-xl font-bold mb-3 text-gray-900">전담 A/S 지원</h3>
+          <p class="text-gray-500 leading-relaxed">한중 이중언어 고객센터, 7일 내 응답. 반품/교환 걱정 없이 안심하고 매장을 운영하세요.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 창업 절차 -->
+  <section id="process" class="py-24 md:py-32 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <div class="inline-block bg-primary-50 text-primary-700 text-sm font-bold px-4 py-1.5 rounded-full mb-4">창업 절차</div>
+        <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900">4단계로 시작하는 배대지 창업</h2>
+        <p class="mt-4 text-gray-500 max-w-2xl mx-auto text-lg">복잡한 과정은 저희가 다 처리합니다</p>
+      </div>
+      <div class="grid md:grid-cols-4 gap-8">
+        <div class="relative text-center">
+          <div class="w-20 h-20 bg-gradient-to-br from-primary-500 to-primary-700 rounded-2xl flex items-center justify-center text-white text-3xl font-extrabold mx-auto mb-6 shadow-lg shadow-primary-200 rotate-3 hover:rotate-0 transition">1</div>
+          <h3 class="text-lg font-bold mb-2 text-gray-900">가입 신청</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">무료로 회원가입하고 기본 정보를 제출하세요. 영업일 1일 이내 승인됩니다.</p>
+          <div class="hidden md:block absolute top-10 left-[65%] w-[70%] border-t-2 border-dashed border-primary-200"></div>
+        </div>
+        <div class="relative text-center">
+          <div class="w-20 h-20 bg-gradient-to-br from-primary-500 to-primary-700 rounded-2xl flex items-center justify-center text-white text-3xl font-extrabold mx-auto mb-6 shadow-lg shadow-primary-200 -rotate-3 hover:rotate-0 transition">2</div>
+          <h3 class="text-lg font-bold mb-2 text-gray-900">상품 선정</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">상품 라이브러리에서 원하는 상품을 선택하고 원클릭으로 스토어에 등록하세요.</p>
+          <div class="hidden md:block absolute top-10 left-[65%] w-[70%] border-t-2 border-dashed border-primary-200"></div>
+        </div>
+        <div class="relative text-center">
+          <div class="w-20 h-20 bg-gradient-to-br from-primary-500 to-primary-700 rounded-2xl flex items-center justify-center text-white text-3xl font-extrabold mx-auto mb-6 shadow-lg shadow-primary-200 rotate-3 hover:rotate-0 transition">3</div>
+          <h3 class="text-lg font-bold mb-2 text-gray-900">주문 및 발송</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">고객 주문이 들어오면 시스템이 자동 동기화하고 창고에서 포장 후 발송합니다.</p>
+          <div class="hidden md:block absolute top-10 left-[65%] w-[70%] border-t-2 border-dashed border-primary-200"></div>
+        </div>
+        <div class="text-center">
+          <div class="w-20 h-20 bg-gradient-to-br from-primary-500 to-primary-700 rounded-2xl flex items-center justify-center text-white text-3xl font-extrabold mx-auto mb-6 shadow-lg shadow-primary-200 -rotate-3 hover:rotate-0 transition">4</div>
+          <h3 class="text-lg font-bold mb-2 text-gray-900">수익 정산</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">고객 수령 확인 후 마진 정산. 언제든 출금 가능합니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 왜 우리인가 -->
+  <section class="py-24 md:py-32 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-2 gap-16 items-center">
+        <div>
+          <div class="inline-block bg-primary-50 text-primary-700 text-sm font-bold px-4 py-1.5 rounded-full mb-4">왜 중속달인가</div>
+          <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 leading-tight">2,000명 이상의<br>창업자가 선택한 이유</h2>
+          <p class="mt-5 text-gray-500 text-lg leading-relaxed">단순한 대행 플랫폼이 아닙니다. 상품 소싱부터 운영 교육까지 창업 여정의 든든한 파트너입니다.</p>
+          <div class="mt-10 space-y-6">
+            <div class="flex items-start gap-4">
+              <div class="w-11 h-11 bg-emerald-50 rounded-xl flex items-center justify-center flex-shrink-0">
+                <svg class="w-6 h-6 text-emerald-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              </div>
+              <div>
+                <h4 class="font-bold text-gray-900 text-lg">재고 리스크 제로</h4>
+                <p class="text-gray-500 mt-1">선주문 없이 주문 들어온 만큼만 구매 발송. 자금 부담이 없습니다.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="w-11 h-11 bg-emerald-50 rounded-xl flex items-center justify-center flex-shrink-0">
+                <svg class="w-6 h-6 text-emerald-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              </div>
+              <div>
+                <h4 class="font-bold text-gray-900 text-lg">독점 공급 채널</h4>
+                <p class="text-gray-500 mt-1">5,000개 공장과 깊이 있는 협력으로 경쟁할 수 없는 가격을 확보합니다.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="w-11 h-11 bg-emerald-50 rounded-xl flex items-center justify-center flex-shrink-0">
+                <svg class="w-6 h-6 text-emerald-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              </div>
+              <div>
+                <h4 class="font-bold text-gray-900 text-lg">1:1 운영 멘토링</h4>
+                <p class="text-gray-500 mt-1">전담 운영 어드바이저가 초보자부터 숙련자까지 성장을 돕습니다.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4">
+              <div class="w-11 h-11 bg-emerald-50 rounded-xl flex items-center justify-center flex-shrink-0">
+                <svg class="w-6 h-6 text-emerald-500" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              </div>
+              <div>
+                <h4 class="font-bold text-gray-900 text-lg">자동화 시스템</h4>
+                <p class="text-gray-500 mt-1">주문 자동 연동, 재고 실시간 업데이트로 시간과 노력을 절약합니다.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="bg-gradient-to-br from-gray-50 to-primary-50 rounded-3xl p-8 border border-gray-100">
+          <h3 class="font-bold text-lg mb-6 text-gray-900">창업자 월 수익 참고표</h3>
+          <div class="space-y-7">
+            <div>
+              <div class="flex justify-between mb-2">
+                <span class="text-sm font-semibold text-gray-700">초기 (1~3개월)</span>
+                <span class="text-sm font-bold text-primary-600">150~300만원</span>
+              </div>
+              <div class="w-full bg-gray-100 rounded-full h-3.5">
+                <div class="bg-gradient-to-r from-primary-300 to-primary-400 h-3.5 rounded-full transition-all" style="width: 30%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between mb-2">
+                <span class="text-sm font-semibold text-gray-700">성장기 (3~6개월)</span>
+                <span class="text-sm font-bold text-primary-600">300~800만원</span>
+              </div>
+              <div class="w-full bg-gray-100 rounded-full h-3.5">
+                <div class="bg-gradient-to-r from-primary-400 to-primary-500 h-3.5 rounded-full transition-all" style="width: 55%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between mb-2">
+                <span class="text-sm font-semibold text-gray-700">안정기 (6~12개월)</span>
+                <span class="text-sm font-bold text-primary-600">800~2,000만원</span>
+              </div>
+              <div class="w-full bg-gray-100 rounded-full h-3.5">
+                <div class="bg-gradient-to-r from-primary-500 to-primary-600 h-3.5 rounded-full transition-all" style="width: 80%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between mb-2">
+                <span class="text-sm font-semibold text-gray-700">전문가 (12개월~)</span>
+                <span class="text-sm font-bold text-primary-700">2,000만원 이상</span>
+              </div>
+              <div class="w-full bg-gray-100 rounded-full h-3.5">
+                <div class="bg-gradient-to-r from-primary-600 to-primary-700 h-3.5 rounded-full transition-all" style="width: 95%"></div>
+              </div>
+            </div>
+          </div>
+          <p class="text-xs text-gray-400 mt-8">* 위 수치는 참고용이며, 실제 수익은 개인 운영 역량에 따라 다릅니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 요금제 -->
+  <section id="pricing" class="py-24 md:py-32 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <div class="inline-block bg-primary-50 text-primary-700 text-sm font-bold px-4 py-1.5 rounded-full mb-4">요금제</div>
+        <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900">나에게 맞는 플랜 선택</h2>
+        <p class="mt-4 text-gray-500 max-w-2xl mx-auto text-lg">창업 단계에 맞춘 유연한 플랜</p>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+        <!-- 체험판 -->
+        <div class="bg-white rounded-2xl p-8 border border-gray-200 hover:border-primary-200 hover:shadow-xl transition-all">
+          <h3 class="text-xl font-bold text-gray-900">체험판</h3>
+          <p class="text-gray-500 text-sm mt-1">처음 시작하는 분께 추천</p>
+          <div class="mt-7 mb-7">
+            <span class="text-5xl font-extrabold text-gray-900">무료</span>
+          </div>
+          <ul class="space-y-3.5 mb-9">
+            <li class="flex items-center gap-3 text-sm text-gray-600">
+              <svg class="w-5 h-5 text-emerald-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              상품 최대 100개
+            </li>
+            <li class="flex items-center gap-3 text-sm text-gray-600">
+              <svg class="w-5 h-5 text-emerald-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              기본 물류 채널
+            </li>
+            <li class="flex items-center gap-3 text-sm text-gray-600">
+              <svg class="w-5 h-5 text-emerald-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              커뮤니티 Q&A
+            </li>
+            <li class="flex items-center gap-3 text-sm text-gray-400">
+              <svg class="w-5 h-5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+              1:1 운영 멘토링
+            </li>
+          </ul>
+          <a href="#contact" class="block text-center bg-gray-100 text-gray-700 px-6 py-3.5 rounded-xl font-semibold hover:bg-gray-200 transition">무료로 시작</a>
+        </div>
+        <!-- 창업판 -->
+        <div class="bg-white rounded-2xl p-8 border-2 border-primary-500 relative shadow-2xl shadow-primary-100">
+          <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-gradient-to-r from-primary-500 to-primary-700 text-white text-xs font-bold px-5 py-2 rounded-full">가장 인기</div>
+          <h3 class="text-xl font-bold text-gray-900">창업판</h3>
+          <p class="text-gray-500 text-sm mt-1">본격적으로 사업하실 분</p>
+          <div class="mt-7 mb-7">
+            <span class="text-5xl font-extrabold text-gray-900">29.9</span>
+            <span class="text-gray-500 text-base">만원/월</span>
+          </div>
+          <ul class="space-y-3.5 mb-9">
+            <li class="flex items-center gap-3 text-sm text-gray-600">
+              <svg class="w-5 h-5 text-emerald-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              상품 무제한
+            </li>
+            <li class="flex items-center gap-3 text-sm text-gray-600">
+              <svg class="w-5 h-5 text-emerald-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              특급 물류 채널
+            </li>
+            <li class="flex items-center gap-3 text-sm text-gray-600">
+              <svg class="w-5 h-5 text-emerald-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              1:1 운영 멘토링
+            </li>
+            <li class="flex items-center gap-3 text-sm text-gray-600">
+              <svg class="w-5 h-5 text-emerald-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              우선 A/S 처리
+            </li>
+          </ul>
+          <a href="#contact" class="block text-center bg-gradient-to-r from-primary-500 to-primary-700 text-white px-6 py-3.5 rounded-xl font-bold hover:opacity-90 transition shadow-lg shadow-primary-200">바로 시작하기</a>
+        </div>
+        <!-- 기업판 -->
+        <div class="bg-white rounded-2xl p-8 border border-gray-200 hover:border-primary-200 hover:shadow-xl transition-all">
+          <h3 class="text-xl font-bold text-gray-900">기업판</h3>
+          <p class="text-gray-500 text-sm mt-1">팀 단위 운영에 적합</p>
+          <div class="mt-7 mb-7">
+            <span class="text-5xl font-extrabold text-gray-900">99</span>
+            <span class="text-gray-500 text-base">만원/월</span>
+          </div>
+          <ul class="space-y-3.5 mb-9">
+            <li class="flex items-center gap-3 text-sm text-gray-600">
+              <svg class="w-5 h-5 text-emerald-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              창업판 전체 기능
+            </li>
+            <li class="flex items-center gap-3 text-sm text-gray-600">
+              <svg class="w-5 h-5 text-emerald-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              프라이빗 상품 커스텀
+            </li>
+            <li class="flex items-center gap-3 text-sm text-gray-600">
+              <svg class="w-5 h-5 text-emerald-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              전담 계정 매니저
+            </li>
+            <li class="flex items-center gap-3 text-sm text-gray-600">
+              <svg class="w-5 h-5 text-emerald-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              API 연동 지원
+            </li>
+          </ul>
+          <a href="#contact" class="block text-center bg-gray-100 text-gray-700 px-6 py-3.5 rounded-xl font-semibold hover:bg-gray-200 transition">상담 신청</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 창업 후기 -->
+  <section id="reviews" class="py-24 md:py-32 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <div class="inline-block bg-primary-50 text-primary-700 text-sm font-bold px-4 py-1.5 rounded-full mb-4">창업 후기</div>
+        <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900">창업자들의 생생한 이야기</h2>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100">
+          <div class="flex items-center gap-1 mb-4">
+            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <p class="text-gray-600 leading-relaxed mb-6">"재고 없이 시작할 수 있어서 부담 없이 도전했어요. 3개월 차부터 월 400만원 수익이 나오기 시작했고, 지금은 전업으로 하고 있습니다."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 bg-primary-100 rounded-full flex items-center justify-center text-primary-700 font-bold text-sm">김</div>
+            <div>
+              <div class="font-semibold text-gray-900 text-sm">김서연</div>
+              <div class="text-gray-400 text-xs">창업 8개월차</div>
+            </div>
+          </div>
+        </div>
+        <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100">
+          <div class="flex items-center gap-1 mb-4">
+            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <p class="text-gray-600 leading-relaxed mb-6">"중국어를 전혀 못해도 문제없었어요. 상품 등록부터 고객 응대까지 다 한국어로 지원해주니까 정말 편했습니다. 멘토링이 특히 큰 도움이 됐어요."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 bg-primary-100 rounded-full flex items-center justify-center text-primary-700 font-bold text-sm">이</div>
+            <div>
+              <div class="font-semibold text-gray-900 text-sm">이준호</div>
+              <div class="text-gray-400 text-xs">창업 5개월차</div>
+            </div>
+          </div>
+        </div>
+        <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100">
+          <div class="flex items-center gap-1 mb-4">
+            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+          </div>
+          <p class="text-gray-600 leading-relaxed mb-6">"직장 다니면서 부업으로 시작했는데, 자동화 시스템 덕분에 시간이 많이 안 들어요. 지금은 본업보다 수익이 더 좋아졌습니다."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 bg-primary-100 rounded-full flex items-center justify-center text-primary-700 font-bold text-sm">박</div>
+            <div>
+              <div class="font-semibold text-gray-900 text-sm">박지민</div>
+              <div class="text-gray-400 text-xs">창업 12개월차</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 자주 묻는 질문 -->
+  <section id="faq" class="py-24 md:py-32 bg-gray-50">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <div class="inline-block bg-primary-50 text-primary-700 text-sm font-bold px-4 py-1.5 rounded-full mb-4">FAQ</div>
+        <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900">자주 묻는 질문</h2>
+      </div>
+      <div class="space-y-4">
+        <details class="bg-white rounded-2xl border border-gray-100 group" open>
+          <summary class="px-7 py-5 cursor-pointer flex items-center justify-between font-semibold text-gray-900 hover:text-primary-600 transition">
+            창업 자금은 얼마나 필요한가요?
+            <svg class="w-5 h-5 text-gray-400 group-open:rotate-180 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </summary>
+          <div class="px-7 pb-6 text-gray-500 leading-relaxed">
+            거의 무비용으로 시작 가능합니다! 체험판은 완전 무료이며, 고객 주문이 들어온 후에만 상품 구매가와 배송비를 결제하시면 됩니다. 선입고 재고가 필요 없어 초기 자금 부담이 없습니다.
+          </div>
+        </details>
+        <details class="bg-white rounded-2xl border border-gray-100 group">
+          <summary class="px-7 py-5 cursor-pointer flex items-center justify-between font-semibold text-gray-900 hover:text-primary-600 transition">
+            중국어를 못해도 창업할 수 있나요?
+            <svg class="w-5 h-5 text-gray-400 group-open:rotate-180 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </summary>
+          <div class="px-7 pb-6 text-gray-500 leading-relaxed">
+            전혀 문제없습니다! 한국어 상품 소재, 한중 이중언어 고객센터를 제공하며, 공장과의 모든 소통은 저희가 대행합니다. 고객님은 한국 시장 판매에만 집중하시면 됩니다.
+          </div>
+        </details>
+        <details class="bg-white rounded-2xl border border-gray-100 group">
+          <summary class="px-7 py-5 cursor-pointer flex items-center justify-between font-semibold text-gray-900 hover:text-primary-600 transition">
+            배송은 얼마나 걸리나요?
+            <svg class="w-5 h-5 text-gray-400 group-open:rotate-180 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </summary>
+          <div class="px-7 pb-6 text-gray-500 leading-relaxed">
+            일반 물류 5~7 영업일, 특급 채널 3~5 영업일 소요됩니다. 주문 확인 후 24시간 이내 출고되며, 전 과정 물류 추적이 가능합니다.
+          </div>
+        </details>
+        <details class="bg-white rounded-2xl border border-gray-100 group">
+          <summary class="px-7 py-5 cursor-pointer flex items-center justify-between font-semibold text-gray-900 hover:text-primary-600 transition">
+            반품은 어떻게 처리되나요?
+            <svg class="w-5 h-5 text-gray-400 group-open:rotate-180 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </summary>
+          <div class="px-7 pb-6 text-gray-500 leading-relaxed">
+            품질 문제는 전액 무료 반품/교환 처리됩니다. 고객 변심의 경우 배송비는 고객 부담입니다. 모든 A/S 요청은 7일 이내 빠르게 처리하여 번거로움을 최소화합니다.
+          </div>
+        </details>
+        <details class="bg-white rounded-2xl border border-gray-100 group">
+          <summary class="px-7 py-5 cursor-pointer flex items-center justify-between font-semibold text-gray-900 hover:text-primary-600 transition">
+            어떤 플랫폼에서 판매할 수 있나요?
+            <svg class="w-5 h-5 text-gray-400 group-open:rotate-180 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </summary>
+          <div class="px-7 pb-6 text-gray-500 leading-relaxed">
+            쿠팡, 네이버 스마트스토어, 11번가, 지마켓 등 한국 주요 이커머스 플랫폼에서 판매 가능합니다. 각 플랫폼 입점 가이드와 등록 튜토리얼도 제공합니다.
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 상담 신청 -->
+  <section id="contact" class="py-24 md:py-32 bg-gradient-to-br from-primary-900 via-primary-800 to-indigo-900 relative overflow-hidden">
+    <div class="absolute inset-0 opacity-10">
+      <div class="absolute top-10 right-20 w-80 h-80 bg-white rounded-full blur-3xl"></div>
+      <div class="absolute bottom-10 left-10 w-64 h-64 bg-primary-300 rounded-full blur-3xl"></div>
+    </div>
+    <div class="relative max-w-2xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="text-3xl md:text-4xl lg:text-5xl font-extrabold text-white mb-6 leading-tight">배대지 창업,<br>지금 시작하세요</h2>
+      <p class="text-primary-200 text-lg mb-12">정보를 남겨주시면 전담 어드바이저가 24시간 내 연락드려 맞춤형 창업 플랜을 제안해 드립니다.</p>
+      <form class="bg-white/10 backdrop-blur-lg rounded-3xl p-8 md:p-10 border border-white/15" onsubmit="event.preventDefault(); alert('상담 신청이 완료되었습니다! 빠른 시일 내에 연락드리겠습니다.');">
+        <div class="space-y-4">
+          <input type="text" placeholder="이름" required class="w-full px-5 py-4 rounded-xl bg-white/10 border border-white/20 text-white placeholder-white/50 focus:outline-none focus:ring-2 focus:ring-white/30 focus:border-transparent">
+          <input type="tel" placeholder="연락처 (예: 010-1234-5678)" required class="w-full px-5 py-4 rounded-xl bg-white/10 border border-white/20 text-white placeholder-white/50 focus:outline-none focus:ring-2 focus:ring-white/30 focus:border-transparent">
+          <input type="email" placeholder="이메일" class="w-full px-5 py-4 rounded-xl bg-white/10 border border-white/20 text-white placeholder-white/50 focus:outline-none focus:ring-2 focus:ring-white/30 focus:border-transparent">
+          <select class="w-full px-5 py-4 rounded-xl bg-white/10 border border-white/20 text-white/70 focus:outline-none focus:ring-2 focus:ring-white/30 focus:border-transparent">
+            <option value="" class="text-gray-800">관심 있는 플랜 선택</option>
+            <option value="free" class="text-gray-800">체험판 (무료)</option>
+            <option value="pro" class="text-gray-800">창업판 (29.9만원/월)</option>
+            <option value="enterprise" class="text-gray-800">기업판 (99만원/월)</option>
+          </select>
+          <button type="submit" class="w-full bg-white text-primary-700 px-8 py-4 rounded-xl font-bold text-lg hover:bg-primary-50 transition shadow-xl">
+            무료 상담 신청하기
+          </button>
+        </div>
+      </form>
+      <p class="text-primary-300/60 text-xs mt-6">제출 시 개인정보 처리방침에 동의하게 되며, 입력하신 정보는 상담 외 목적으로 사용되지 않습니다.</p>
+    </div>
+  </section>
+
+  <!-- 푸터 -->
+  <footer class="bg-gray-950 text-gray-400 py-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-4 gap-10">
+        <div>
+          <div class="flex items-center gap-2.5 mb-5">
+            <div class="w-9 h-9 bg-gradient-to-br from-primary-500 to-primary-700 rounded-lg flex items-center justify-center text-white font-bold text-sm">중</div>
+            <span class="text-xl font-extrabold text-white tracking-tight">중속달</span>
+          </div>
+          <p class="text-sm leading-relaxed">중국 배송대행지 창업 원스톱 플랫폼. 한국 창업자의 크로스보더 커머스 성공을 돕습니다.</p>
+        </div>
+        <div>
+          <h4 class="text-white font-bold mb-5">서비스</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#" class="hover:text-white transition">상품 소싱</a></li>
+            <li><a href="#" class="hover:text-white transition">창고 대행 발송</a></li>
+            <li><a href="#" class="hover:text-white transition">크로스보더 물류</a></li>
+            <li><a href="#" class="hover:text-white transition">운영 교육</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-bold mb-5">고객 지원</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#" class="hover:text-white transition">도움말 센터</a></li>
+            <li><a href="#" class="hover:text-white transition">초보자 가이드</a></li>
+            <li><a href="#" class="hover:text-white transition">자주 묻는 질문</a></li>
+            <li><a href="#" class="hover:text-white transition">고객센터</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-bold mb-5">연락처</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li>카카오톡: @중속달</li>
+            <li>전화: 02-1234-5678</li>
+            <li>이메일: info@zhongsuda.kr</li>
+            <li>영업시간: 평일 09:00~18:00</li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+        <p class="text-sm">&copy; 2026 중속달. All rights reserved.</p>
+        <div class="flex gap-6 text-sm">
+          <a href="#" class="hover:text-white transition">개인정보처리방침</a>
+          <a href="#" class="hover:text-white transition">이용약관</a>
+          <a href="#" class="hover:text-white transition">환불정책</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
